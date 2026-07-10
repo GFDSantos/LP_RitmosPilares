@@ -1,0 +1,75 @@
+.lazer{
+    padding:70px 8%;
+    background:#f8fafc;
+}
+
+.lazer-tag{
+    display:inline-block;
+    color:#005DAA;
+    font-weight:700;
+    letter-spacing:2px;
+    font-size:.9rem;
+    margin-bottom:18px;
+}
+
+.lazer h2{
+    font-size:2.6rem;
+    color:#08142e;
+    margin-bottom:18px;
+}
+
+.lazer-texto{
+    max-width:760px;
+    color:#555;
+    font-size:1.08rem;
+    line-height:1.8;
+    margin-bottom:50px;
+}
+
+.lazer-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:28px;
+}
+
+.lazer-card{
+    overflow:hidden;
+    border-radius:22px;
+    background:#fff;
+    box-shadow:0 12px 28px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.lazer-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 18px 35px rgba(0,0,0,.14);
+}
+
+.lazer-card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+    display:block;
+}
+
+@media(max-width:900px){
+    .lazer-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px){
+    .lazer{
+        padding:60px 24px;
+        text-align:center;
+    }
+    .lazer h2{
+        font-size:2rem;
+    }
+    .lazer-texto{
+        margin:0 auto 40px;
+    }
+    .lazer-grid{
+        grid-template-columns:1fr;
+    }
+}

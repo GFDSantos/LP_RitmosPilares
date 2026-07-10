@@ -1,0 +1,66 @@
+.sobre{
+    padding:70px 8%;
+    background:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:60px;
+}
+
+.sobre-texto{
+    flex:1;
+    max-width:650px;
+}
+
+.sobre-tag{
+    display:inline-block;
+    color:#005DAA;
+    font-weight:700;
+    letter-spacing:2px;
+    font-size:.9rem;
+    margin-bottom:18px;
+}
+
+.sobre h2{
+    font-size:2.8rem;
+    color:#08142e;
+    margin-bottom:28px;
+    line-height:1.15;
+}
+
+.sobre p{
+    color:#555;
+    font-size:1.08rem;
+    line-height:1.9;
+    text-align:justify;
+}
+
+.sobre-imagem{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.sobre-imagem img{
+    width:100%;
+    max-width:560px;
+    border-radius:28px;
+    object-fit:cover;
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+}
+
+@media(max-width:900px){
+    .sobre{
+        flex-direction:column;
+        text-align:center;
+        gap:40px;
+    }
+
+    .sobre-texto{
+        max-width:100%;
+    }
+
+    .sobre p{
+        text-align:left;
+    }
+}
