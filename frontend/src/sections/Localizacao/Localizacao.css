@@ -8,6 +8,8 @@
 .localizacao-texto {
   text-align: center;
   margin-bottom: 30px;
+  max-width: 900px;
+  margin: 0 auto 40px;  
 }
 
 .localizacao-texto h2 {
@@ -19,6 +21,8 @@
 .localizacao-texto p {
   color: #555;
   font-size: 1.1rem;
+  line-height: 1.9;
+  margin-bottom: 18px;
 }
 
 /* ================= IMAGENS ================= */
