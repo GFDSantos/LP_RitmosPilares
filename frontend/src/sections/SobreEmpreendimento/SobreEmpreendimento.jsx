@@ -22,7 +22,7 @@ function SobreEmpreendimento() {
        </p>
 
         <p>
-          O Saudosa Praça Onze é um lançamento da Cury que une tradição,
+          A Cury desenvolveu esse projeto pensando em unir a tradição,
           mobilidade e qualidade de vida em um dos endereços mais
           emblemáticos do Rio de Janeiro.
 
@@ -35,6 +35,8 @@ function SobreEmpreendimento() {
           projeto foi pensado para acompanhar o estilo de vida urbano,
           proporcionando bem-estar, segurança e conveniência em um bairro
           que vive um novo momento de valorização.
+
+          <br /><strong>O Saudosa Praça Onze fica a 5 minutos da Zona Sul.</strong>
         </p>
 
       </div>
