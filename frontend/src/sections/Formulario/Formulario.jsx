@@ -48,10 +48,10 @@ E-mail: ${email}
       >
 
         <button
-          className="fechar-btn"
+          className="voltar-btn"
           onClick={fecharFormulario}
         >
-          Fechar Formulário
+          ← Voltar
         </button>
 
         <h2>
@@ -59,9 +59,11 @@ E-mail: ${email}
         </h2>
 
         <p>
-          Preencha os dados e fale
-          com um especialista.
+          Preencha seus dados e um especialista da Cury
+          entrará em contato para apresentar o empreendimento
+          e esclarecer todas as suas dúvidas.
         </p>
+
 
         <input
           type="text"

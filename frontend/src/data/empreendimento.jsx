@@ -50,9 +50,9 @@ diferenciais: [
 ],
 
 plantas: [
-  "/images/plantas/estudioIIsaudosa.webp",
-  "/images/plantas/qtovarsaudosa.webp",
-  "/images/plantas/doisqtossuitevarsaudosa.webp",
+  "/images/plantas/estudioIIsaudosa.png",
+  "/images/plantas/qtovarsaudosa.png",
+  "/images/plantas/doisqtossuitevarsaudosa.png",
 ],
 
   localizacao: [

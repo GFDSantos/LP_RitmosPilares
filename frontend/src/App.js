@@ -4,22 +4,28 @@ import Hero from "./sections/Hero/Hero";
 import SobreEmpreendimento from "./sections/SobreEmpreendimento/SobreEmpreendimento";
 import Diferenciais from "./sections/Diferenciais/Diferenciais";
 import Galeria from "./sections/Galeria/Galeria";
-import Lazer from "./components/Lazer/Lazer";
-import Localizacao from "./sections/Localizacao/Localizacao";
-import WhatsAppButton from "./components/WhatsAppButton/WhatsAppButton";
 import Plantas from "./sections/Plantas/Plantas";
-import Formulario from "./sections/Formulario/Formulario";
+import Localizacao from "./sections/Localizacao/Localizacao";
+import Lazer from "./components/Lazer/Lazer";
+import WhatsAppButton from "./components/WhatsAppButton/WhatsAppButton";
 import Footer from "./components/Footer/Footer";
+import Formulario from "./sections/Formulario/Formulario";
+import SimuFormulario from "./sections/SimuFormulario/SimuFormulario";
 
 function App() {
   const [formularioAberto, setFormularioAberto] =
     useState(false);
 
-  return(
+  const [simulacaoAberta, setSimulacaoAberta] =
+    useState(false);
+  return (
     <>
       <Navbar
         abrirFormulario={() =>
           setFormularioAberto(true)
+        }
+        abrirSimulacao={() =>
+          setSimulacaoAberta(true)
         }
       />
       <Formulario
@@ -27,8 +33,13 @@ function App() {
         fecharFormulario={() =>
           setFormularioAberto(false)
         }
-      />    
-    
+      />
+      <SimuFormulario
+        aberto={simulacaoAberta}
+        fecharFormulario={() =>
+          setSimulacaoAberta(false)
+        }
+      />
       <Hero
         abrirFormulario={() =>
           setFormularioAberto(true)
@@ -39,11 +50,11 @@ function App() {
       <Diferenciais />
       <Galeria />
       <Plantas />
-      <Localizacao/>
+      <Localizacao />
       <WhatsAppButton />
       <Footer />
     </>
-    );
+  );
 }
 
 export default App;
