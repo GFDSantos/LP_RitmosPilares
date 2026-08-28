@@ -1,0 +1,129 @@
+/* ===================================================
+   HERO
+=================================================== */
+
+.hero {
+  min-height: 55vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  /* espaço para navbar fixa (calculado dinamicamente via JS) */
+  padding: calc(var(--navbar-height, 100px) + 24px) 8% 24px;
+  background:#ffffff;
+  color:#ffffff
+}
+
+/* ===================================================
+   BADGE
+=================================================== */
+.hero-content .hero-badge{
+  display:inline-flex;
+  align-items:center;
+  padding:10px 20px;
+  border-radius:999px;
+  background:#4CAF50;
+  border:1px solid #4CAF50;
+  color:#ffffff;
+  font-size:.82rem;
+  font-weight:700;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  margin-bottom:24px;
+  box-shadow:0 6px 16px rgba(76,175,80,.20);
+}
+/* ===================================================
+   CONTEÚDO
+=================================================== */
+
+.hero-content {
+  flex: 1;
+  max-width: 520px;
+}
+
+.hero-content h1 {
+  font-size:48px;
+  font-weight:800;
+  margin-bottom:20px;
+  line-height:1;
+  color:#111111;
+}
+
+.hero-content h2{
+  font-size:30px;
+  font-weight:700;
+  margin-bottom:22px;
+  color:#111111;
+}
+
+.hero-content p {
+  font-size:20px;
+  margin-bottom:20px;
+  line-height:1.4;
+  color:#222222;
+}
+
+.hero-content span {
+  display:block;
+  font-size:16px;
+  opacity:.85;
+  margin-bottom:24px;
+  color:#333333;
+}
+
+/* ===================================================
+   IMAGEM
+=================================================== */
+
+.hero-image {
+  flex:1;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.hero-image img {
+  width:100%;
+  max-width:620px;
+  height:auto;
+  border-radius:36px;
+
+  object-fit:cover;
+  object-position:center top;
+
+  box-shadow:
+    0 16px 40px rgba(0,0,0,.12);
+}
+
+/* ===================================================
+   MOBILE
+=================================================== */
+
+@media (max-width:768px){
+
+  .hero {
+    flex-direction:column;
+    text-align:center;
+    /* padding-top já vem calculado pela regra acima (--navbar-height + 24px) */
+    padding-bottom: 50px;
+    min-height:auto;
+  }
+
+  .hero-content h1 {
+    font-size:42px;
+  }
+
+  .hero-content p {
+    font-size:18px;
+  }
+
+  .hero-content span {
+    font-size:16px;
+    margin-bottom:20px;
+  }
+
+  .hero-image img {
+    max-width:100%;
+    margin-top:20px;
+  }
+}

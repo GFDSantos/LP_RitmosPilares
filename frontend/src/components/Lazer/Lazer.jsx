@@ -4,29 +4,47 @@ import empreendimento from "../../data/empreendimento";
 function Lazer() {
   return (
     <section className="lazer">
-      <span className="lazer-tag">
-        ÁREA DE LAZER
-      </span>
-      <h2>
-        Lazer pensado para todas as idades
-      </h2>
-      <p className="lazer-texto">
-        O Saudosa Praça Onze oferece espaços planejados para proporcionar
-        conforto, bem-estar e momentos inesquecíveis com sua família e amigos.
-      </p>
-      <div className="lazer-grid">
-        {empreendimento.lazer.map((foto, index) => (
-          <div
-            key={index}
-            className="lazer-card"
-          >
-            <img
-              src={foto}
-              alt={`Lazer ${index + 1}`}
-            />
-          </div>
-        ))}
+
+      <div className="lazer-header">
+
+        <span className="lazer-tag">
+          {empreendimento.lazer.tag}
+        </span>
+
+        <h2>
+          {empreendimento.lazer.titulo}
+        </h2>
+
+        <p className="lazer-texto">
+          {empreendimento.lazer.texto}
+        </p>
+
       </div>
+
+      <div className="lazer-grid">
+
+        {empreendimento.lazer.itens.map((item) => (
+          <article
+            className="lazer-card"
+            key={item.nome}
+          >
+
+            <img
+              src={item.imagem}
+              alt={item.nome}
+            />
+
+            <div className="lazer-card-info">
+              <h3>
+                {item.nome}
+              </h3>
+            </div>
+
+          </article>
+        ))}
+
+      </div>
+
     </section>
   );
 }

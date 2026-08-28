@@ -1,0 +1,117 @@
+.formulario-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.70);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow-y: auto;
+  padding: 80px 20px 30px;
+  z-index: 99999;
+}
+
+.formulario-container {
+  width: 430px;
+  max-width: 95%;
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 32px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+  position: relative;
+}
+
+.formulario-container h2 {
+  font-size: 2rem;
+  line-height: 1.15;
+  color: #25D366; /* Verde */
+  margin-bottom: 18px;
+}
+
+.formulario-container p {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.formulario-container input {
+  width: 100%;
+  padding: 18px;
+  margin-bottom: 18px;
+  border-radius: 14px;
+  border: 1px solid #d7d7d7;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.25s;
+  box-sizing: border-box;
+}
+
+.formulario-container input:focus {
+  border-color: #25D366;
+  box-shadow: 0 0 0 4px rgba(37, 211, 102, 0.2);
+}
+
+/* ===========================
+   BOTÃO VOLTAR
+=========================== */
+.voltar-btn {
+  background: none;
+  border: none;
+  color: #25D366; /* Verde */
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 22px;
+  padding: 0;
+  transition: 0.25s;
+}
+
+.voltar-btn:hover {
+  color: #20BA5A; /* Verde um pouco mais escuro ao passar o mouse */
+  transform: translateX(-3px);
+}
+
+/* ===========================
+   BOTÃO ENVIAR / SIMULAR
+=========================== */
+.enviar-btn {
+  width: 100%;
+  padding: 16px;
+  margin-top: 10px;
+  background: #25D366; /* Verde */
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.30s;
+}
+
+.enviar-btn:hover {
+  background: #20BA5A; /* Verde levemente mais escuro */
+  transform: scale(1.02);
+}
+
+.enviar-btn:disabled {
+  opacity: 0.50;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (max-width: 768px) {
+  .formulario-overlay {
+    padding: 90px 15px 30px;
+  }
+
+  .formulario-container {
+    width: 100%;
+    padding: 28px 22px;
+  }
+
+  .formulario-container h2 {
+    font-size: 1.8rem;
+  }
+}

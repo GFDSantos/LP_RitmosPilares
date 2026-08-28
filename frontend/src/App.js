@@ -1,16 +1,17 @@
 import { useState } from "react";
+
 import Navbar from "./components/Navbar/Navbar";
-import Hero from "./sections/Hero/Hero";
-import SobreEmpreendimento from "./sections/SobreEmpreendimento/SobreEmpreendimento";
-import Diferenciais from "./sections/Diferenciais/Diferenciais";
-import Galeria from "./sections/Galeria/Galeria";
-import Plantas from "./sections/Plantas/Plantas";
-import Localizacao from "./sections/Localizacao/Localizacao";
+import Hero from "./components/Hero/Hero";
+import SobreEmpreendimento from "./components/SobreEmpreendimento/SobreEmpreendimento";
+import Diferenciais from "./components/Diferenciais/Diferenciais";
+import Galeria from "./components/Galeria/Galeria";
+import Plantas from "./components/Plantas/Plantas";
+import Localizacao from "./components/Localizacao/Localizacao";
 import Lazer from "./components/Lazer/Lazer";
 import WhatsAppButton from "./components/WhatsAppButton/WhatsAppButton";
 import Footer from "./components/Footer/Footer";
-import Formulario from "./sections/Formulario/Formulario";
-import SimuFormulario from "./sections/SimuFormulario/SimuFormulario";
+import Formulario from "./components/Formulario/Formulario";
+import SimuFormulario from "./components/SimuFormulario/SimuFormulario";
 
 function App() {
   const [formularioAberto, setFormularioAberto] =

@@ -6,7 +6,7 @@ function WhatsAppButton() {
   return (
     <a
       className="whatsapp-button"
-      href={`https://wa.me/${empreendimento.whatsapp}`}
+      href={`https://wa.me/${empreendimento.contato.whatsapp}`}
       target="_blank"
       rel="noreferrer"
     >
